@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trap.pse-heimdal.eu/sitemap.xml
