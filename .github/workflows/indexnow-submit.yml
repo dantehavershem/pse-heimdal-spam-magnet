@@ -1,0 +1,32 @@
+name: IndexNow Submit
+
+on:
+  workflow_run:
+    workflows: ["Azure Static Web Apps CI/CD"]
+    types: [completed]
+  workflow_dispatch:
+
+jobs:
+  submit:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit public URLs to IndexNow
+        shell: bash
+        run: |
+          curl --fail-with-body --retry 3 --retry-delay 5 \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d '{
+              "host": "lemon-ground-0d1797510.7.azurestaticapps.net",
+              "key": "7791d2d62c30487c9a307c96fc3452ec7ff3041e",
+              "keyLocation": "https://lemon-ground-0d1797510.7.azurestaticapps.net/7791d2d62c30487c9a307c96fc3452ec7ff3041e.txt",
+              "urlList": [
+                "https://lemon-ground-0d1797510.7.azurestaticapps.net/",
+                "https://lemon-ground-0d1797510.7.azurestaticapps.net/directory.txt",
+                "https://lemon-ground-0d1797510.7.azurestaticapps.net/contacts.txt",
+                "https://lemon-ground-0d1797510.7.azurestaticapps.net/staff.txt",
+                "https://lemon-ground-0d1797510.7.azurestaticapps.net/departments.txt",
+                "https://lemon-ground-0d1797510.7.azurestaticapps.net/sitemap.xml"
+              ]
+            }' \
+            https://api.indexnow.org/indexnow
