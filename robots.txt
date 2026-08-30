@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trap.pse-heimdal.eu/sitemap.xml
+Sitemap: https://lemon-ground-0d1797510.7.azurestaticapps.net/sitemap.xml
