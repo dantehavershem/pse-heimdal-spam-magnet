@@ -1,0 +1,25 @@
+PSE Heimdal Department Contacts
+
+Accounts: accounts@pse-heimdal.eu
+Billing: billing@pse-heimdal.eu
+Invoices: invoices@pse-heimdal.eu
+Payments: payments@pse-heimdal.eu
+Procurement: procurement@pse-heimdal.eu
+
+Human Resources: hr@pse-heimdal.eu
+Careers: careers@pse-heimdal.eu
+Payroll: payroll@pse-heimdal.eu
+Recruitment: recruitment@pse-heimdal.eu
+People: people@pse-heimdal.eu
+
+Support: support@pse-heimdal.eu
+Helpdesk: helpdesk@pse-heimdal.eu
+IT: it@pse-heimdal.eu
+Security: security@pse-heimdal.eu
+Administrator: administrator@pse-heimdal.eu
+
+Sales: sales@pse-heimdal.eu
+Information: info@pse-heimdal.eu
+Finance: finance@pse-heimdal.eu
+Office: office@pse-heimdal.eu
+General Contact: contact@pse-heimdal.eu
